@@ -165,3 +165,10 @@ This project is licensed under the MIT License. Unauthorized copying, reproducti
 - React and Vite communities
 - Firebase for backend services
 - Tailwind CSS for styling
+
+---
+
+## 📬 Muallif va aloqa / Author & Contact
+
+**Muallif / Author:** Eraliyev Behruzbek  
+**Telefon / Phone:** [+998 97 169 08 07](tel:+998971690807)
