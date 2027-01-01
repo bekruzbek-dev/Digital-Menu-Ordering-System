@@ -1,4 +1,4 @@
-# Digital Menu Ordering System
+# Raqamli menyu buyurtma tizimi
 
 A modern, responsive restaurant ordering system that allows customers to browse menus, place orders via QR codes, and enables staff to manage orders efficiently. Built with React, Firebase, and Vite.
 
@@ -72,12 +72,12 @@ A modern, responsive restaurant ordering system that allows customers to browse 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/iamtahasc/digital-menu-ordering-system.git
+   git clone https://github.com/bekruzbek-dev/Digital-Menu-Ordering-System.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd digital-menu-ordering-system
+   cd Digital-Menu-Ordering-System
    ```
 
 3. Install dependencies:
@@ -156,7 +156,10 @@ The system supports three user roles:
 
 This project is licensed under the MIT License. Unauthorized copying, reproduction, or redistribution of this project without proper credit to the original author is strictly prohibited -see the [LICENSE](LICENSE) file for details.
 
-## 👥 Authors
+## 👥 Mualliflar
+
+- Moslashtirgan va joylashtirgan: **Eraliyev Behruzbek**
+- Asl loyiha muallifi: **Taha Contractor** (asl mualliflik krediti saqlanadi)
 
 
 
@@ -168,6 +171,6 @@ This project is licensed under the MIT License. Unauthorized copying, reproducti
 
 ## ✍️ Project Attribution
 
-**Moslashtirgan va joylashtirgan / Customized and deployed by: Eraliyev Behruzbek**
+**Muallif / Customized and deployed by: Eraliyev Behruzbek**
 
-Original lead developer: Taha Contractor. Original credits are retained.
+Original project credit: Taha Contractor. This attribution is retained in accordance with the original project license.
