@@ -158,7 +158,7 @@ This project is licensed under the MIT License. Unauthorized copying, reproducti
 
 ## 👥 Authors
 
-- Taha Contractor (https://github.com/iamtahasc) - Lead Developer
+
 
 ## 🙏 Acknowledgments
 
