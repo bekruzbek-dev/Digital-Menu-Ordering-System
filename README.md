@@ -165,3 +165,9 @@ This project is licensed under the MIT License. Unauthorized copying, reproducti
 - React and Vite communities
 - Firebase for backend services
 - Tailwind CSS for styling
+
+## ✍️ Project Attribution
+
+**Moslashtirgan va joylashtirgan / Customized and deployed by: Eraliyev Behruzbek**
+
+Original lead developer: Taha Contractor. Original credits are retained.
